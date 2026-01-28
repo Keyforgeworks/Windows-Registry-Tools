@@ -1,0 +1,49 @@
+# PowerShell
+*.ps1xml
+*.psd1
+*.psm1
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Registry export files (may contain sensitive data)
+*.reg
+
+# Logs
+*.log
+*.txt
+
+# Test files
+test-*.ps1
+*-test.ps1
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# User-specific files that may contain sensitive paths or data
+config.json
+settings.json
+credentials.json
+*.env
+
+# Output directories
+output/
+results/
+exports/
+
+# Documentation builds
+docs/_build/
+site/
